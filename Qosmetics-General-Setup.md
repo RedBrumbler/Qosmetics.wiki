@@ -21,9 +21,9 @@ All Qosmetics specific Editor GUIs can be found in the top bar in Tools->Qosmeti
 ## Qosmetics Config Editor
 For the project I have decided to make some things configurable, which I will now show based on the GUI that you should find here:
 
-![EditorConfigLocation](https://raw.githubusercontent.com/RedBrumbler/Qosmetics/master/Wiki/Images/Generic/EditorConfigLocation.png)
+![EditorConfigLocation](https://raw.githubusercontent.com/RedBrumbler/Qosmetics/master/Wiki/Images/Generic/ConfigEditorLocation.png)
 
-![EditorConfigWindow](https://raw.githubusercontent.com/RedBrumbler/Qosmetics/master/Wiki/Images/Generic/EditorConfigWindow.png)
+![EditorConfigWindow](https://raw.githubusercontent.com/RedBrumbler/Qosmetics/master/Wiki/Images/Generic/ConfigEditorWindow.png)
 
 ### object cleanup at export config
 The top two options are **Remove Lights at export** and **Remove Cameras at export**, all these options will do is if you export your object with either lights or cameras still on it (from a blender export maybe) it will remove these so that you will not accidentally have these in your exported object and have to re export. This can be left disabled if you are doing this on purpose however.
