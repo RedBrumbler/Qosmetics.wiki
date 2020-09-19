@@ -1,10 +1,11 @@
 Welcome to the Qosmetics wiki!
+
 Multiple Guides exist here for the purpose of allowing newcomers to use the qosmetics project to export cosmetic items:
 
-[Generic setup]()
+[General Setup](https://github.com/RedBrumbler/Qosmetics/wiki/Qosmetics-General-Setup)
 
-[Saber Guide]()
+[Saber Exporter](https://github.com/RedBrumbler/Qosmetics/wiki/Qosmetics-Saber-Exporter)
 
-[Bloq Guide]()
+[Bloq Exporter](https://github.com/RedBrumbler/Qosmetics/wiki/Qosmetics-Bloq-Exporter)
 
-[Wall Guide]()
+[Wall Exporter](https://github.com/RedBrumbler/Qosmetics/wiki/Qosmetics-Wall-Exporter)
