@@ -1,4 +1,4 @@
-[General Setup]()
+[General Setup](https://github.com/RedBrumbler/Qosmetics/wiki/Qosmetics-General-Setup)
 
 [Saber Exporter](https://github.com/RedBrumbler/Qosmetics/wiki/Qosmetics-Saber-Exporter)
 
