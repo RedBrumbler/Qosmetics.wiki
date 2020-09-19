@@ -12,7 +12,7 @@ After installing Unity Hub, you will want to click the unity link up there, and 
 
 ![AndroidBuildSupport](https://raw.githubusercontent.com/RedBrumbler/Qosmetics/master/Wiki/Images/Generic/AndroidBuildSupport.png)
 
-After that's installed you want to unzip the unity project to a location that suits you, then you'll be able to open the project by heading to the Assets/Scenes/questsaber.unity file and opening that. (going forward you'll be able to open the project from unity hub too)
+After that's installed you want to unzip the unity project to a location that suits you, then you'll be able to open the project by heading to the `Assets/Scenes/questsaber.unity` file and opening that. (going forward you'll be able to open the project from unity hub too)
 
 Now that you've hopefully opened the project, you'll find a template file and a qosmetics cam in the scene, we will come back to the camera later in this guide, and the template is for that cosmetics specific exporter guide.
 
