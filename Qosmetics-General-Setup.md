@@ -56,6 +56,6 @@ Now onto the Main part of the project, the Exporters. These can be found here:
 ![ExportersLocation](https://raw.githubusercontent.com/RedBrumbler/Qosmetics/master/Wiki/Images/Generic/ExportersLocation.png)
 
 And the links to their specific guides are here:
- - [Quest Bloqs]()
- - [Quest Sabers]()
- - [Quest Walls]()
+ - [Quest Bloqs](https://github.com/RedBrumbler/Qosmetics/wiki/Qosmetics-Bloq-Exporter)
+ - [Quest Sabers](https://github.com/RedBrumbler/Qosmetics/wiki/Qosmetics-Saber-Exporter)
+ - [Quest Walls](https://github.com/RedBrumbler/Qosmetics/wiki/Qosmetics-Wall-Exporter)
