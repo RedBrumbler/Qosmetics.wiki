@@ -4,5 +4,7 @@ Multiple Guides exist here for the purpose of allowing newcomers to use the qosm
 [Generic setup]()
 
 [Saber Guide]()
+
 [Bloq Guide]()
+
 [Wall Guide]()
