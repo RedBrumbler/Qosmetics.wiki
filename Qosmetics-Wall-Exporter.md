@@ -1,5 +1,3 @@
-# Qosmetics Wall Exporter
-
 ![QosmeticsGif](https://raw.githubusercontent.com/RedBrumbler/Qosmetics/master/Wiki/Images/Generic/Qosmetics.gif)
 
 If you haven't already, check out the General Qosmetics exporter setup guide [here](TODO URL)
