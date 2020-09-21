@@ -3,7 +3,7 @@
 Qosmetics is finally here! and that means it's time for me to communicate how to use the exporters for the mod. for each type of exporter it will be split across 2 guides, this one, and the specific guide for that exporter. The reason for this is that the project and initial setup for all exporters is the same, and that way I can write a guide more specific to each exporter without repeating too much information. This will also go for information directly related to just the project and not the specific exporters, so here we go:
 
 ### Needed files:
-- [Unity project](https://github.com/RedBrumbler/Qosmetics/releases/download/v1.0.0/QosmeticsUnityProject.zip)
+- [Unity project](https://github.com/RedBrumbler/Qosmetics/releases/latest/download/QosmeticsUnityProject.zip)
 - [Unity Hub](https://unity3d.com/get-unity/download)
 - [Unity 2019.3.2f1](https://unity3d.com/get-unity/download/archive) Get the Unity hub version and: **Don't forget to add android build support in unity hub!**
 
