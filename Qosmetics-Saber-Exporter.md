@@ -69,7 +69,7 @@ Now we will have a look at how to configure a trail:
 ![TrailReferences](https://raw.githubusercontent.com/RedBrumbler/Qosmetics/master/Wiki/Images/Sabers/TrailReferences.png)
 
 As you can see, there are some options here, let's go through them one by one:
- - **Trail Material** This is where you drag in the material to use for the trail
+ - **Trail Material** This is where you drag in the material to use for the trail, recommended to use is the `particles->unlit color shader` from unity itself, set to transparent and 2 sided mode
  - **Color Type** this drop down will show LeftSaber, RightSaber and Custom. If configured with Leftsaber this trail will use the leftsaber color, RightSaber gives rightsaber color, and custom color will use the color that's configured up next:"
  - **Trail Color** the color used when colortype is defined as Custom
  - **Multiplier Color** the color the trail color will be multiplied by
